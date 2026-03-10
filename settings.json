@@ -1,0 +1,16 @@
+{
+    "rank_input": "=10",
+    "use_max_rank": false,
+    "find_both_ranks": true,
+    "include_offline": true,
+    "last_seen_hours": "24",
+    "sort_option": "List Order",
+    "include_link": true,
+    "include_seller": true,
+    "include_reputation": false,
+    "include_quantity": false,
+    "include_last_seen": true,
+    "include_lowest_price": true,
+    "include_highest_price": false,
+    "calculate_total": true
+}
